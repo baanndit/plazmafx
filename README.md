@@ -1,2 +1,30 @@
-# plazmafx
-PlazmaFX – kill effecty i head effecty do FiveM (Windows). Pobieranie: Releases.
+# PlazmaFX – kill effect, head effect i plazma z lufy do FiveM
+
+Aplikacja na Windows 10/11, która zmienia wygląd efektów w FiveM na Twoim komputerze. Wybierasz styl jak skin, oglądasz podgląd i instalujesz jednym kliknięciem.
+
+**[⬇️ Pobierz PlazmaFX.exe](https://github.com/baanndit/plazmafx/releases/latest)** · [Strona](https://plazmafx.plazmafx-serwer.workers.dev) · [Discord](https://discord.gg/Gdxu8rDpVH)
+
+## Co potrafi
+
+- **Kill effect** – 31 stylów ekranu po zabiciu (Fiolet, Neon, VHS, Synthwave, Tęcza…)
+- **Head / body effect** – 95 efektów trafienia (EMP, konfetti, fajerwerki, klaun…)
+- **Plazma z lufy** – kolorowy błysk przy strzale
+- **Moje zestawy** – cały wygląd pod jedną nazwą, zmiana jednym kliknięciem
+- **Kopia i przywracanie** – aplikacja zapisuje oryginalne pliki i oddaje je w każdej chwili
+
+## Jak zacząć
+
+1. Pobierz `PlazmaFX.exe` z zakładki Releases.
+2. Zamknij FiveM i uruchom aplikację.
+3. Wybierz efekt, kliknij **Zainstaluj** i włącz FiveM.
+
+Windows może pokazać okno SmartScreen, bo plik nie ma płatnego certyfikatu. Sumę SHA-256 każdego wydania znajdziesz w pliku `wersja.json`.
+
+## Ważne
+
+- Efekty widzisz tylko Ty. Niektóre serwery zabraniają modyfikacji – sprawdź regulamin serwera.
+- PlazmaFX nie jest powiązany z Rockstar Games, Take-Two Interactive ani Cfx.re.
+
+---
+
+**English:** Windows app that changes kill, headshot and muzzle-flash effects in FiveM, client-side only. Preview, one-click install, one-click restore.
