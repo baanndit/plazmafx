@@ -7,7 +7,7 @@ Aplikacja na Windows 10/11, która zmienia wygląd efektów w FiveM na Twoim kom
 ## Co potrafi
 
 - **Kill effect** – 31 stylów ekranu po zabiciu (Fiolet, Neon, VHS, Synthwave, Tęcza…)
-- **Head / body effect** – 93 efekty trafienia (EMP, konfetti, fajerwerki, klaun…)
+- **Head / body effect** – 91 efektów trafienia (EMP, konfetti, fajerwerki, klaun…)
 - **Plazma z lufy** – kolorowy błysk przy strzale
 - **Moje zestawy** – cały wygląd pod jedną nazwą, zmiana jednym kliknięciem
 - **Kopia i przywracanie** – aplikacja zapisuje oryginalne pliki i oddaje je w każdej chwili
